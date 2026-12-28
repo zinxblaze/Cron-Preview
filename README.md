@@ -2,6 +2,10 @@
 
 Preview the next run times for a five-field cron expression in a named IANA time zone. It is a read-only calculator: it does not install jobs, execute commands, or modify your crontab.
 
+**[Download cron-preview for Python (.zip)](https://github.com/zinxblaze/cron-preview/archive/refs/heads/main.zip)**
+
+This is a command-line tool. Install Python 3.10 or newer, extract the ZIP and open a terminal in the folder containing `pyproject.toml`. Run the commands below from that folder.
+
 ## Install
 
 Requires Python 3.10 or newer. The runtime has no third-party dependencies when the operating system provides an IANA time-zone database. On Windows, install the optional `windows-tzdata` extra if `zoneinfo` cannot find time zones.
